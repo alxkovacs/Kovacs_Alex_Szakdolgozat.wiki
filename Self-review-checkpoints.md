@@ -4,6 +4,6 @@
 - The name of the function is always some action or verb that tells you where to use it in the operation.
 - Blank lines that have no explicit purpose are deleted.
 - The application should be responsive. No fixed values. Use FractionallySizedBox or Expanded widget with flex values.
-[] Database operations should be outsourced to a separate service layer.
+[ ] Database operations should be outsourced to a separate service layer.
 
 Last but not least, rebase to the target branch.
