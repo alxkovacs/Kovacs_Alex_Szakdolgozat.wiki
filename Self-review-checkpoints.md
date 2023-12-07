@@ -1,5 +1,6 @@
 # Before we finalise our pull requests, we have to check these rules on our code: 
 
+- [x] Use Padding instead of SizedBox.
 - [x] Do not leave unnecessary comments, like todo comments, or function explaining. The code should have been explain itself.
 - [x] Not using MediaQuery. Instead, use Expanded or FractionallySizedBox.
 - [x] For MVVM, the data is stored in the viewmodel. The view should only contain display.
