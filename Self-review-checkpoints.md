@@ -2,6 +2,7 @@
 
 - [x] Do not leave unnecessary comments, like todo comments, or function explaining. The code should have been explain itself.
 - [x] Not using MediaQuery. Instead, use Expanded or FractionallySizedBox.
+- [x] For MVVM, the data is stored in the viewmodel. The view should only contain display.
 - [x] Outsource texts to the TranslationEN file.
 - [x] Using navigation in viewModel.
 - [x] The name of the function is always some action or verb that tells you where to use it in the operation.
