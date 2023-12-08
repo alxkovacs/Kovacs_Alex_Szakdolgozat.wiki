@@ -14,4 +14,4 @@
 - [x] Use null coalescing operator.
 - [x] To use the viewmodel, we use the Provider package. ``` final signUpScreenViewModel = Provider.of<signUpScreenViewModel>(context); ```
 
-Last but not least, rebase to the target branch.
+Last but not least, rebase to the target branch and update the belonging trello ticket.
