@@ -10,6 +10,7 @@
 - [x] Blank lines that have no explicit purpose are deleted.
 - [x] The application should be responsive. No fixed values. Use FractionallySizedBox or Expanded widget with flex values.
 - [x] Database operations should be outsourced to a separate service layer.
+- [x] Each model should have a DTO.
 - [x] Use null coalescing operator.
 - [x] To use the viewmodel, we use the Provider package. ``` final signUpScreenViewModel = Provider.of<signUpScreenViewModel>(context); ```
 
