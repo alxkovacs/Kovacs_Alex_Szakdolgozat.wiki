@@ -12,7 +12,7 @@
 - [x] Database operations should be outsourced to a separate service layer.
 - [x] Each model should have a DTO.
 - [x] Use null coalescing operator.
-- [x] To use the viewmodel, we use the Provider package. ``` final signUpScreenViewModel = Provider.of<signUpScreenViewModel>(context);```
+- [x] To use the viewmodel, we use the Provider package. ``` final signUpScreenViewModel = Provider.of<signUpScreenViewModel>(context); ```
 - [x] Avoid more than one notifyListeners() call in one flow.
 
 
